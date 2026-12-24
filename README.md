@@ -1,6 +1,6 @@
 # MoPhatt Studio
 
-Designed by Sambo85. MoPhatt Studio 1.2.19: standalone sampler for macOS and Windows, with VST3, optional VST2 and macOS Audio Unit plugins.
+Designed by Sambo85. MoPhatt Studio 1.2.20: standalone sampler for macOS and Windows, with VST3, optional VST2 and macOS Audio Unit plugins.
 
 [Download the app installers](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/latest)
 
@@ -12,7 +12,7 @@ The app reads the update feed from this repository and verifies signed downloads
 
 ## Rack designs
 
-Choose **Options → General → Design**: MoPhatt, Wood / Gold, Studio / Graphite, Vintage / Walnut, **UltraPhatt / Green** or TurboPhatt / Red. The green UltraPhatt skin is included in MoPhatt Studio.
+Choose **Options → General → Design**: MoPhatt, Wood / Gold, Studio / Graphite, Vintage / Walnut, **UltraPhatt / Green** or TurboPhatt / Red. All six finishes use brushed metallic surfaces and complete rack frames, including the green UltraPhatt skin. The new hardware-inspired app icon is included.
 
 DRUM BREAKS is accessible beside OPTIONS and through the Options menu, including plugins and collapsed Library view. Platinum Phatt and Classic Vol.12 banks are included in the installers; their existing add-on activation rules apply.
 
