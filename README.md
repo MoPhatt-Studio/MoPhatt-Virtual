@@ -1,14 +1,20 @@
 # MoPhatt Studio
 
-Designed by Sambo85. Standalone sampler for macOS and Windows, with VST3 and macOS Audio Unit plugins.
+Designed by Sambo85. MoPhatt Studio 1.2.19: standalone sampler for macOS and Windows, with VST3, optional VST2 and macOS Audio Unit plugins.
 
 [Download the app installers](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/latest)
 
 ## Updates and privacy
 
-Updates are manual only. Choose **Check for updates** under Options or LCD **EDIT > Settings > Updates**. Before each update connection, the app asks permission. Declining keeps it offline. No scheduled checks, telemetry or licence-server connections. Licence names, keys and device codes are not sent by the updater.
+Automatic update notifications check this repository at most once per day and can be disabled under **Options → General**. Download and installation require confirmation. You can also choose **Check for updates** under Options or LCD **EDIT → Settings → Updates**. No telemetry or licence-server connections are used; licence names, keys and device codes are not sent by the updater.
 
-With permission, it reads a signed feed from this repository and downloads and verifies the installer. Connections use github.com and GitHub delivery domains such as release-assets.githubusercontent.com. GitHub receives the IP address and ordinary connection data. OS installation permission may still be required. Close your DAW before updating plugins. Install version 1.1.9 once to obtain the updater.
+The app reads the update feed from this repository and verifies signed downloads before installation. Connections use github.com and GitHub delivery domains such as release-assets.githubusercontent.com. GitHub receives the IP address and ordinary connection data. OS installation permission may still be required. Close your DAW before updating plugins.
+
+## Rack designs
+
+Choose **Options → General → Design**: MoPhatt, Wood / Gold, Studio / Graphite, Vintage / Walnut, **UltraPhatt / Green** or TurboPhatt / Red. The green UltraPhatt skin is included in MoPhatt Studio.
+
+DRUM BREAKS is accessible beside OPTIONS and through the Options menu, including plugins and collapsed Library view. Platinum Phatt and Classic Vol.12 banks are included in the installers; their existing add-on activation rules apply.
 
 ## Playback
 
