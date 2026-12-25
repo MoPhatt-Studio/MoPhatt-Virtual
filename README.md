@@ -1,11 +1,13 @@
-# MoPhatt Studio 1.2.22
+# MoPhatt Studio 1.2.23
 
 Designed by Sambo85.
 
+Lower sampler CPU usage with unchanged sound and voice limits. In a Mac-side3-instance comparison, normal8/32-note polyphony used approximately77-80% less render time; all compared audio buffers were bit-identical. Actual iPad/DAW savings depend on the session.
+
 ## Download
 
-- [macOS installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.22/MoPhatt-Studio-macOS-1.2.22.pkg)
-- [Windows installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.22/MoPhatt-Studio-Windows-1.2.22.exe)
+- [macOS installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.23/MoPhatt-Studio-macOS-1.2.23.pkg)
+- [Windows installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.23/MoPhatt-Studio-Windows-1.2.23.exe)
 
 Existing users can choose Check for updates. Mac: Intel/Apple Silicon, macOS12+, standalone/AU/VST3 and optional VST2. Windows10+ x64: standalone/VST3 and optional VST2.
 
@@ -15,6 +17,6 @@ One LCD player handles Songs, Drum breaks (audio loops), Drum patterns (percussi
 
 Addon banks use the original16 main categories with at most4 subcategories each. Source IDs, preset order, favourites and user presets are preserved. The approved six metallic rack designs are retained.
 
-iPad/iPhone standalone and AUv3 are installed through the author's local Xcode project (Build20006). Desktop updates do not install iOS apps.
+iPad/iPhone standalone and AUv3 are installed through the author's local Xcode project (Build20007). Desktop updates do not install iOS apps.
 
 Ultra Phatt Workstation remains a separate paused project. Source code, key generators, signing keys and private licences are not distributed in this release.
