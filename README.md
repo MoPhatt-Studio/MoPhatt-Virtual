@@ -1,4 +1,6 @@
-# MoPhatt Studio 1.2.23
+# MoPhatt Studio 1.2.24
+
+Preset and parameter snapshots are preserved across editor changes and host save/restore. Internal preset changes notify the host; factory-import flags no longer leak into project snapshots. Logic track freeze is managed by Logic.
 
 Designed by Sambo85.
 
@@ -6,8 +8,8 @@ Lower sampler CPU usage with unchanged sound and voice limits. In a Mac-side3-in
 
 ## Download
 
-- [macOS installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.23/MoPhatt-Studio-macOS-1.2.23.pkg)
-- [Windows installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.23/MoPhatt-Studio-Windows-1.2.23.exe)
+- [macOS installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.24/MoPhatt-Studio-macOS-1.2.24.pkg)
+- [Windows installer](https://github.com/MoPhatt-Studio/MoPhatt-Virtual/releases/download/v1.2.24/MoPhatt-Studio-Windows-1.2.24.exe)
 
 Existing users can choose Check for updates. Mac: Intel/Apple Silicon, macOS12+, standalone/AU/VST3 and optional VST2. Windows10+ x64: standalone/VST3 and optional VST2.
 
@@ -17,6 +19,6 @@ One LCD player handles Songs, Drum breaks (audio loops), Drum patterns (percussi
 
 Addon banks use the original16 main categories with at most4 subcategories each. Source IDs, preset order, favourites and user presets are preserved. The approved six metallic rack designs are retained.
 
-iPad/iPhone standalone and AUv3 are installed through the author's local Xcode project (Build20007). Desktop updates do not install iOS apps.
+iPad/iPhone standalone and AUv3 are installed through the author's local Xcode project (Build20008). Desktop updates do not install iOS apps.
 
 Ultra Phatt Workstation remains a separate paused project. Source code, key generators, signing keys and private licences are not distributed in this release.
